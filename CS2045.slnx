@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="./CS2045/CS2045.csproj" />
+  <Project Path="./CS2045.Tests/CS2045.Tests.csproj" />
+</Solution>
